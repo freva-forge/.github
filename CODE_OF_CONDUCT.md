@@ -23,7 +23,7 @@ In short:
 
 If you experience or see behaviour that breaks this code, or have any
 other concern, please write to the organisation's owners at
-**freva@dkrz.de**. Only the owners read it. We respect requests for
+**CONDUCT_CONTACT**. Only the owners read it. We respect requests for
 confidentiality, to protect those affected.
 
 If the concern is about an owner, write to the other owners directly
