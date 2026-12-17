@@ -14,4 +14,4 @@
 - [ ] No secrets, no downloads or uploads while the tool runs
 - [ ] Every parameter has a `help` text
 - [ ] For a release: the manifest's `version` is bumped
-- [ ] For a new tool: an open-source licence and the maintainers in `forge.toml`
+- [ ] For a new tool: an open-source licence and the maintainers in `.freva-forge.toml`

@@ -33,7 +33,7 @@ tools are Python.
    |---|---|
    | `freva-tool.toml` | the manifest: name, version, parameters, how to run it |
    | `pixi.toml` | the environment the tool needs |
-   | `forge.toml` | you and any co-maintainers (GitHub handles), and the licence |
+   | `.freva-forge.toml` | you and any co-maintainers (GitHub handles), and the licence |
    | `src/` | the code |
    | `tests/` | at least one run on small sample data |
 
